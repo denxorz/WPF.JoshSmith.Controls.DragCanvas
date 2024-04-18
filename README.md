@@ -33,6 +33,9 @@ This package is based on the following articles:
 
 ## Versions & Release Notes
 
+version 2.0.3:
+ * Fix missing readme in nuget package
+
 version 2.0.2:
  * Add 'net8.0'
 

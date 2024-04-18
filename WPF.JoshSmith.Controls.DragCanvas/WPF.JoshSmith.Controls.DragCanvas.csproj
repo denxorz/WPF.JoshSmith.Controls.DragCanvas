@@ -7,7 +7,7 @@
 
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 
-    <Version>2.0.2</Version>
+    <Version>2.0.3</Version>
 
     <RootNamespace>WPF.JoshSmith.Controls.DragCanvas</RootNamespace>
     <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
