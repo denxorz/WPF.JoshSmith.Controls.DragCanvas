@@ -7,16 +7,21 @@
 
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 
+    <Version>2.0.2</Version>
+
     <RootNamespace>WPF.JoshSmith.Controls.DragCanvas</RootNamespace>
     <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
-    <Authors>Denxorz</Authors>
+    <Company>Denxorz</Company>
+    <Authors>Dennis Geldhof</Authors>
+    <Copyright>Copyright @ Dennis Geldhof 2024</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <Description>A Canvas which manages dragging of the UIElements it contains.</Description>
     <PackageProjectUrl>https://github.com/denxorz/WPF.JoshSmith.Controls.DragCanvas</PackageProjectUrl>
     <RepositoryUrl>https://github.com/denxorz/WPF.JoshSmith.Controls.DragCanvas</RepositoryUrl>
     <PackageTags>wpf drag canvas josh smith</PackageTags>
-    <Version>2.0.2</Version>
     <PackageIcon>icons8-hand-drag-50.png</PackageIcon>
+    <Title>WPF JoshSmith Controls DragCanvas</Title>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
   <ItemGroup Condition=" '$(TargetFramework)' == 'net452' or '$(TargetFramework)' == 'net472'">
     <Reference Include="PresentationCore" />
@@ -25,10 +30,13 @@
     <Reference Include="WindowsBase" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="..\icons8-hand-drag-50.png">
+    <None Include="..\icons8-hand-drag-50.png" Link="icons8-hand-drag-50.png">
       <Pack>True</Pack>
-      <PackagePath>
-      </PackagePath>
+      <PackagePath>\</PackagePath>
+    </None>
+    <None Include="..\README.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
     </None>
   </ItemGroup>
 </Project>
