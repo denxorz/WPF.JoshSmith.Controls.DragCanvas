@@ -1,12 +1,13 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
-
   <PropertyGroup>
-    
-    <TargetFrameworks>net452;net472;netcoreapp3.1;net5.0-windows</TargetFrameworks>
+    <TargetFrameworks>net452;net472;netcoreapp3.1;net5.0-windows;net8.0-windows</TargetFrameworks>
     <UseWPF>true</UseWPF>
-    
-    <RootNamespace>WPF.JoshSmith.Controls.DragCanvas</RootNamespace>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+
+    <RootNamespace>WPF.JoshSmith.Controls.DragCanvas</RootNamespace>
     <PackageRequireLicenseAcceptance>true</PackageRequireLicenseAcceptance>
     <Authors>Denxorz</Authors>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
@@ -14,23 +15,20 @@
     <PackageProjectUrl>https://github.com/denxorz/WPF.JoshSmith.Controls.DragCanvas</PackageProjectUrl>
     <RepositoryUrl>https://github.com/denxorz/WPF.JoshSmith.Controls.DragCanvas</RepositoryUrl>
     <PackageTags>wpf drag canvas josh smith</PackageTags>
-    <Version>2.0.1</Version>
+    <Version>2.0.2</Version>
     <PackageIcon>icons8-hand-drag-50.png</PackageIcon>
-    
   </PropertyGroup>
-
   <ItemGroup Condition=" '$(TargetFramework)' == 'net452' or '$(TargetFramework)' == 'net472'">
     <Reference Include="PresentationCore" />
     <Reference Include="PresentationFramework" />
     <Reference Include="System.Xaml" />
     <Reference Include="WindowsBase" />
   </ItemGroup>
-
   <ItemGroup>
     <None Include="..\icons8-hand-drag-50.png">
       <Pack>True</Pack>
-      <PackagePath></PackagePath>
+      <PackagePath>
+      </PackagePath>
     </None>
   </ItemGroup>
-
 </Project>
