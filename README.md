@@ -33,14 +33,17 @@ This package is based on the following articles:
 
 ## Versions & Release Notes
 
+version 2.0.4:
+ * Add `net11.0`
+
 version 2.0.3:
  * Fix missing readme in nuget package
 
 version 2.0.2:
- * Add 'net8.0'
+ * Add `net8.0`
 
 version 2.0.1:
- * Add 'net5.0'
+ * Add `net5.0`
 
 version 2.0: 
  * Replace 'preview mouse down' event by a normal one, so that buttons/comboboxes/scrollbars work when put on draggable controls. Downside, these controls can no longer be dragged on themselves.
