@@ -36,7 +36,8 @@ jobs:
       uses: actions/upload-artifact@v4
       with:
         name: Denxorz.WPF.JoshSmith.Controls.DragCanvas.nupkg
-        path: WPF.JoshSmith.Controls.DragCanvas/bin/**/*.nupkg
+        path: WPF.JoshSmith.Controls.DragCanvas/bin/Release/*.nupkg
+        if-no-files-found: error
 
   publish:
     needs: build
