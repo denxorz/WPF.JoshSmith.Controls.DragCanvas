@@ -366,8 +366,12 @@ public class DragCanvas : Canvas
     {
         base.OnPreviewMouseUp(e);
 
-        // Reset the field whether the left or right mouse button was 
-        // released, in case a context menu was opened on the drag element.
+        if (e.ChangedButton != MouseButton.Left)
+            return;
+
+        // Reset the drag state whether or not a context menu was opened
+        // on the drag element.
+        this.IsDragInProgress = false;
         this.ElementBeingDragged = null;
     }
 
