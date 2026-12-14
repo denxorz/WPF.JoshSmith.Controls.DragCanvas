@@ -1,4 +1,5 @@
 using System;
+using System.Linq;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
@@ -487,51 +488,19 @@ public class DragCanvas : Canvas
 
         #endregion // Safety Check
 
-        #region Calculate Z-Indici And Offset
+        var orderedChildren = base.Children
+            .Cast<UIElement>()
+            .OrderBy(child => Canvas.GetZIndex(child))
+            .ToList();
 
-        // Determine the Z-Index for the target UIElement.
-        int elementNewZIndex = -1;
+        orderedChildren.Remove(element);
         if (bringToFront)
-        {
-            foreach (UIElement elem in base.Children)
-                if (elem.Visibility != Visibility.Collapsed)
-                    ++elementNewZIndex;
-        }
+            orderedChildren.Add(element);
         else
-        {
-            elementNewZIndex = 0;
-        }
+            orderedChildren.Insert(0, element);
 
-        // Determine if the other UIElements' Z-Index 
-        // should be raised or lowered by one. 
-        int offset = (elementNewZIndex == 0) ? +1 : -1;
-
-        int elementCurrentZIndex = Canvas.GetZIndex(element);
-
-        #endregion // Calculate Z-Indici And Offset
-
-        #region Update Z-Indici
-
-        // Update the Z-Index of every UIElement in the Canvas.
-        foreach (UIElement childElement in base.Children)
-        {
-            if (childElement == element)
-                Canvas.SetZIndex(element, elementNewZIndex);
-            else
-            {
-                int zIndex = Canvas.GetZIndex(childElement);
-
-                // Only modify the z-index of an element if it is  
-                // in between the target element's old and new z-index.
-                if (bringToFront && elementCurrentZIndex < zIndex ||
-                    !bringToFront && zIndex < elementCurrentZIndex)
-                {
-                    Canvas.SetZIndex(childElement, zIndex + offset);
-                }
-            }
-        }
-
-        #endregion // Update Z-Indici
+        for (int index = 0; index < orderedChildren.Count; index++)
+            Canvas.SetZIndex(orderedChildren[index], index);
     }
 
     #endregion // UpdateZOrder
