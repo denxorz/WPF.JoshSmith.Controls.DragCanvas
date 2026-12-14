@@ -14,7 +14,7 @@
     <Company>Denxorz</Company>
     <Authors>Dennis Geldhof</Authors>
     <Copyright>Copyright @ Dennis Geldhof 2027</Copyright>
-    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageLicenseExpression>CPOL-1.02</PackageLicenseExpression>
     <Description>A Canvas which manages dragging of the UIElements it contains.</Description>
     <PackageProjectUrl>https://github.com/denxorz/WPF.JoshSmith.Controls.DragCanvas</PackageProjectUrl>
     <RepositoryUrl>https://github.com/denxorz/WPF.JoshSmith.Controls.DragCanvas</RepositoryUrl>
